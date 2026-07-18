@@ -24,7 +24,8 @@ app = FastAPI(
 service = DocumentPredictionService()
 
 # Ensure the temporary uploads directory exists
-TMP_DIR = Path("tmp")
+project_root = Path(__file__).resolve().parent.parent
+TMP_DIR = project_root / "tmp"
 TMP_DIR.mkdir(exist_ok=True)
 
 # -----------------------------------------------------------------------------
