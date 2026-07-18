@@ -1,0 +1,26 @@
+# AI Document Classifier Configuration
+
+app:
+  name: "AI Document Classifier"
+  version: "1.0.0"
+  log_level: "INFO"
+
+classifier:
+  default_provider: "gemini" # Options: gemini, rules
+  gemini:
+    model_name: "gemini-2.5-flash"
+    temperature: 0.1
+    max_output_tokens: 1024
+  rules:
+    keyword_mapping_path: "config/keywords.json"
+  ml:
+    model_path: "models/classifier.joblib"
+    vectorizer_path: "models/vectorizer.joblib"
+  dataset_dir: "dataset"
+
+document:
+  ocr:
+    enabled: true
+    language: "eng"
+  parser:
+    allowed_extensions: ["pdf", "docx", "png", "jpg", "jpeg", "txt"]

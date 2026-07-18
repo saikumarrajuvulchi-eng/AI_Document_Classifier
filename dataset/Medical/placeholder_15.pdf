@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 823 >>
+stream
+BT
+/F1 12 Tf
+50 750 Td
+(CONFIDENTIAL MEDICAL REPORT & PATIENT DIAGNOSIS RECORD) Tj
+0 -15 Td
+(Patient Name: Robert Miller | DOB: 1980-01-01 | Case #10015) Tj
+0 -15 Td
+(Diagnosis Summary: Mild upper respiratory tract infection.) Tj
+0 -15 Td
+(Chief Complaint: Patient reports persistent dry cough, moderate fever, and fatigue.) Tj
+0 -15 Td
+(Treatment Plan & Prescription: Advised rest, increased fluid intake, and ibuprofen 400mg every 6 hours.) Tj
+0 -15 Td
+(Clinical Assessment: Physical examination shows clear lungs, slightly inflamed throat.) Tj
+0 -15 Td
+(Vital Signs: BP 118/75 mmHg, Pulse 72 bpm, Temp 100.2 F, SpO2 98% on room air.) Tj
+0 -15 Td
+(Attending Physician: Dr. Elizabeth Adams, MD | Clinic: City General Hospital) Tj
+0 -15 Td
+(Lab Tests Ordered: Complete Blood Count \(CBC\) and Respiratory Panel PCR.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+100
+%%EOF

@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 541 >>
+stream
+BT
+/F1 12 Tf
+50 750 Td
+(STORE RECEIPT - SuperMart Store #4051 - Boston, MA) Tj
+0 -15 Td
+(Transaction # TX-990001 | Date: 2026-07-18 | Cashier: Cashier_1) Tj
+0 -15 Td
+(1x Whole Wheat Bread - $3.49) Tj
+0 -15 Td
+(Paid via Visa Card ending in *4242. Auth Code: 001239. Thank you for shopping with us!) Tj
+0 -15 Td
+(2x Fresh Avocados @ $1.50 = $3.00) Tj
+0 -15 Td
+(1x Organic Whole Milk - $4.99) Tj
+0 -15 Td
+(1x Greek Yogurt \(5-pack\) - $6.50) Tj
+0 -15 Td
+(Subtotal: $17.98 | Sales Tax \(6%\): $1.08) Tj
+0 -15 Td
+(TOTAL AMOUNT PAID: $7.50) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+100
+%%EOF

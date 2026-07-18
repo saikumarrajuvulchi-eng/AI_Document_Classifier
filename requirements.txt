@@ -1,0 +1,32 @@
+# AI Document Classifier Dependencies
+
+# Core utilities & configuration
+PyYAML>=6.0.1
+pydantic>=2.6.0
+
+# FastAPI API Stack
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+python-multipart>=0.0.9
+
+# AI & LLM APIs
+google-genai>=0.1.1
+
+# Document parsing
+pypdf>=4.1.0
+pdfplumber>=0.11.0
+python-docx>=1.1.0
+pillow>=10.2.0
+
+# OCR processing
+pytesseract>=0.3.10
+
+# Machine Learning & Model Serialization
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+joblib>=1.3.2
+
+# Testing & Client Utilities
+pytest>=8.0.0
+httpx>=0.27.0

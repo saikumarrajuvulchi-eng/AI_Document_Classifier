@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 825 >>
+stream
+BT
+/F1 12 Tf
+50 750 Td
+(Resume - Emma Smith - Project Manager CV) Tj
+0 -15 Td
+(Objective: Seeking a challenging role as a Python Software Engineer.) Tj
+0 -15 Td
+(Certifications: Certified AWS Cloud Practitioner, Google TensorFlow Developer.) Tj
+0 -15 Td
+(Interests: Open source development, deep learning research, marathon running.) Tj
+0 -15 Td
+(Education: Bachelor of Science in Computer Science, State University, GPA 3.8.) Tj
+0 -15 Td
+(Projects: Personal portfolio website, AI Document Classifier GitHub project.) Tj
+0 -15 Td
+(Experience: Senior Developer at Tech Solutions Inc. Designed REST APIs and led team.) Tj
+0 -15 Td
+(Skills: Python, FastAPI, Django, PostgreSQL, Git, scikit-learn, Machine Learning.) Tj
+0 -15 Td
+(Experience: Software Engineer Intern at CodeCorp. Wrote unit tests and maintained software.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+100
+%%EOF
